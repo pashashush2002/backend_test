@@ -1,0 +1,3 @@
+.\gradlew.bat test
+Для отчёта allure serve allure-results
+Выполнять из-под пользователя кириллицей
